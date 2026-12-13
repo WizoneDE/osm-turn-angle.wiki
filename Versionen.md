@@ -4,6 +4,11 @@
 
 Ausführliche Hinweise und Downloads: [Releases](https://github.com/WizoneDE/osm-turn-angle/releases).
 
+## 0.1.1 (2026-12-13)
+
+- Neues Icon in der Symbolleiste und in `chrome://extensions`: eine Straße mit Abbiegepfeil und
+  dessen Winkel.
+
 ## 0.1.0 (2026-12-13)
 
 Erste Version.

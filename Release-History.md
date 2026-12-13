@@ -4,6 +4,10 @@
 
 Full notes and downloads: [Releases](https://github.com/WizoneDE/osm-turn-angle/releases).
 
+## 0.1.1 (2026-12-13)
+
+- New icon in the toolbar and in `chrome://extensions`: a road with a turn arrow and its angle.
+
 ## 0.1.0 (2026-12-13)
 
 First version.
