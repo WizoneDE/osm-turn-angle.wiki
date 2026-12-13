@@ -1,0 +1,1 @@
+OSM Turn Angles · [Repository](https://github.com/WizoneDE/osm-turn-angle) · [Releases](https://github.com/WizoneDE/osm-turn-angle/releases) · [Issues](https://github.com/WizoneDE/osm-turn-angle/issues) · MIT License
